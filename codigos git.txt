@@ -1,0 +1,11 @@
+git init
+git config --global user.name "rausma22-svg"
+git config --global user.email "rausma22@inemkennedy.edu.co"
+git config user.name
+git config user.email
+clear
+git status
+git add .
+git commit -m "Listo para subir"
+git remote add origin https://github.com/rausma22-svg/primer_repositorio1.git
+git push -u origin master
