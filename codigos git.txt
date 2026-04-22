@@ -1,6 +1,6 @@
 git init
-git config --global user.name "rausma22-svg"
-git config --global user.email "rausma22@inemkennedy.edu.co"
+git config --global user.name "dapuentes53-dotcom"
+git config --global user.email "dapuentes53@inemkennedy.edu.co"
 git config user.name
 git config user.email
 clear
